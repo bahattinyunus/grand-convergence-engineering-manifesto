@@ -4,9 +4,6 @@
 
 # 🌌 Meta-Engineering: Beyond the Code
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![System](https://img.shields.io/badge/System-ONLINE-success?style=for-the-badge&logo=prometheus)](https://github.com/bahattinyunus/meta_engineering1)
 [![Neural Link](https://img.shields.io/badge/Neural_Link-CONNECTED-blue?style=for-the-badge&logo=probot)](https://github.com/bahattinyunus/meta_engineering1)
 [![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](LICENSE)
